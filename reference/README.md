@@ -1,0 +1,12 @@
+# River reference projects
+
+Download one ZIP per project and extract it to its own folder. Open the project's .rPrj file in River 0.1.0 or later. Each archive includes the libraries and models used by the project.
+
+- [555 LED flasher](flasher-555.zip)
+- [ATmega328P board](avr328-board.zip)
+- [ESP32-S3 sensor board](esp32s3-board.zip)
+- [RC low-pass filter](sim-rc-filter.zip)
+- [Common-emitter amplifier](sim-ce-amplifier.zip)
+- [Audio power amplifier](sim-audio-amplifier.zip)
+
+See the [River examples guide](https://github.com/rivermicro/river/blob/main/doc/examples.md) for project descriptions and build instructions.
