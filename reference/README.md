@@ -5,6 +5,7 @@ Download one ZIP per project and extract it to its own folder. Open the project'
 - [555 LED flasher](flasher-555.zip)
 - [ATmega328P board](avr328-board.zip)
 - [ESP32-S3 sensor board](esp32s3-board.zip)
+- [Thermal power board](thermal-power-board.zip): a power board set up for River's thermal analysis (power, mounts, power nets)
 - [RC low-pass filter](sim-rc-filter.zip)
 - [Common-emitter amplifier](sim-ce-amplifier.zip)
 - [Audio power amplifier](sim-audio-amplifier.zip)
