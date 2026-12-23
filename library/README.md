@@ -1,6 +1,6 @@
 # River libraries
 
-The library catalog of [River](https://github.com/rivermicro/river): symbol, footprint, 3D model and simulation libraries that **Library Manager › Online** lists and downloads. `index.json` describes every library (its category, group, size and SHA-256); River checks each download against it.
+The library catalog of [River](https://rivercad.com) (its releases are on this repository's [Releases](https://github.com/rivermicro/rivercad/releases) page): symbol, footprint, 3D model and simulation libraries that **Library Manager › Online** lists and downloads. `index.json` describes every library (its category, group, size and SHA-256); River checks each download against it.
 
 | Folder | What it holds |
 | --- | --- |
