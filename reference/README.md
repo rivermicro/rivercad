@@ -1,11 +1,13 @@
 # River reference projects
 
-Download one ZIP per project and extract it to its own folder. Open the project's .rPrj file in River 0.1.0 or later. Each archive includes the libraries and models used by the project.
+Download one ZIP per project and extract it to its own folder. Open the project's .rPrj file, or a workspace's .rWork file, in River 0.1.0 or later. Each archive includes the libraries and models used by the project.
 
 - [555 LED flasher](flasher-555.zip)
 - [ATmega328P board](avr328-board.zip)
 - [ESP32-S3 sensor board](esp32s3-board.zip)
 - [Thermal power board](thermal-power-board.zip): a power board set up for River's thermal analysis (power, mounts, power nets)
+- [Main board and daughter board](stack.zip): a workspace of two boards stacked on a header and four M3 joints
+- [Split-flap display](splitflap.zip): a workspace of five boards from three projects, the electronics of the open source [splitflap](https://github.com/scottbez1/splitflap) by Scott Bezek and contributors (Apache-2.0), imported from KiCad; changes are listed in its README
 - [RC low-pass filter](sim-rc-filter.zip)
 - [Common-emitter amplifier](sim-ce-amplifier.zip)
 - [Audio power amplifier](sim-audio-amplifier.zip)
