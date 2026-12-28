@@ -10,6 +10,7 @@ Download one ZIP per project and extract it to its own folder. Open the project'
 - [Main board and daughter board](stack.zip): a workspace of two boards stacked on a header and four M3 joints. The analysis of the heat between the two boards needs River 0.1.3; earlier versions open the workspace without it
 - [Split-flap display](splitflap.zip): a workspace of five boards from three projects, the electronics of the open source [splitflap](https://github.com/scottbez1/splitflap) by Scott Bezek and contributors (Apache-2.0), imported from KiCad; changes are listed in its README
 - [RC low-pass filter](sim-rc-filter.zip)
+- [0-9 counter](sim-counter.zip): a TLC555 and a CD4026B that count on a 7-segment display on the sheet (Simulate > Live). Needs River 0.1.3
 - [Common-emitter amplifier](sim-ce-amplifier.zip)
 - [Audio power amplifier](sim-audio-amplifier.zip)
 
